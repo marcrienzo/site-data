@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "checked": "2026-12-08",
+  "currency": "USD",
+  "sources": {
+    "gemini": {"name": "Google Gemini API", "url": "https://ai.google.dev/gemini-api/docs/pricing"},
+    "kling": {"name": "Kling API", "url": "https://kling.ai/document-api/pricing/base/video"},
+    "runway": {"name": "Runway API", "url": "https://docs.dev.runwayml.com/guides/pricing/"},
+    "byteplus": {"name": "BytePlus", "url": "https://www.byteplus.com/en/topic/578667"}
+  },
+  "models": [
+    {"id": "veo31", "name": "Veo 3.1", "maker": "Google", "seller": "gemini", "maxSec": 8, "rows": [
+      {"res": "720p", "audio": "yes", "usd": 0.40},
+      {"res": "1080p", "audio": "yes", "usd": 0.40},
+      {"res": "4K", "audio": "yes", "usd": 0.60}]},
+    {"id": "veo31fast", "name": "Veo 3.1 Fast", "maker": "Google", "seller": "gemini", "maxSec": 8, "rows": [
+      {"res": "720p", "audio": "yes", "usd": 0.10},
+      {"res": "1080p", "audio": "yes", "usd": 0.12},
+      {"res": "4K", "audio": "yes", "usd": 0.30}]},
+    {"id": "veo31lite", "name": "Veo 3.1 Lite", "maker": "Google", "seller": "gemini", "maxSec": 8, "rows": [
+      {"res": "720p", "audio": "yes", "usd": 0.05},
+      {"res": "1080p", "audio": "yes", "usd": 0.08}]},
+
+    {"id": "kling4", "name": "Kling 4.0", "maker": "Kuaishou", "seller": "kling", "rows": [
+      {"res": "720p", "audio": "any", "usd": 0.157},
+      {"res": "1080p", "audio": "any", "usd": 0.235},
+      {"res": "4K", "audio": "any", "usd": 0.549}]},
+    {"id": "kling3", "name": "Kling 3.0", "maker": "Kuaishou", "seller": "kling", "maxSec": 15, "rows": [
+      {"res": "720p", "audio": "no", "usd": 0.084},
+      {"res": "720p", "audio": "yes", "usd": 0.126},
+      {"res": "1080p", "audio": "no", "usd": 0.112},
+      {"res": "1080p", "audio": "yes", "usd": 0.168},
+      {"res": "4K", "audio": "any", "usd": 0.42}]},
+    {"id": "kling26", "name": "Kling 2.6", "maker": "Kuaishou", "seller": "kling", "maxSec": 10, "rows": [
+      {"res": "720p", "audio": "no", "usd": 0.042},
+      {"res": "1080p", "audio": "no", "usd": 0.07},
+      {"res": "1080p", "audio": "yes", "usd": 0.14}]},
+
+    {"id": "seedance25", "name": "Seedance 2.5", "maker": "ByteDance", "seller": "runway", "maxSec": 30, "minUsd": 0.80, "rows": [
+      {"res": "480p", "audio": "yes", "usd": 0.20},
+      {"res": "720p", "audio": "yes", "usd": 0.30},
+      {"res": "1080p", "audio": "yes", "usd": 0.68},
+      {"res": "4K", "audio": "yes", "usd": 1.10}],
+      "note": "A reference video adds 0.10 to 0.57 USD per second."},
+    {"id": "seedance25flash", "name": "Seedance 2.5 Flash", "maker": "ByteDance", "seller": "runway", "maxSec": 30, "minUsd": 0.52, "rows": [
+      {"res": "480p", "audio": "yes", "usd": 0.13},
+      {"res": "720p", "audio": "yes", "usd": 0.20}]},
+    {"id": "seedance2", "name": "Seedance 2.0", "maker": "ByteDance", "seller": "byteplus", "maxSec": 15, "rows": [
+      {"res": "480p", "audio": "yes", "usd": 0.07},
+      {"res": "720p", "audio": "yes", "usd": 0.15},
+      {"res": "1080p", "audio": "yes", "usd": 0.37},
+      {"res": "4K", "audio": "yes", "usd": 0.78}]},
+    {"id": "seedance2fast", "name": "Seedance 2.0 Fast", "maker": "ByteDance", "seller": "byteplus", "maxSec": 15, "rows": [
+      {"res": "480p", "audio": "yes", "usd": 0.06},
+      {"res": "720p", "audio": "yes", "usd": 0.12}]},
+    {"id": "seedance2mini", "name": "Seedance 2.0 Mini", "maker": "ByteDance", "seller": "byteplus", "maxSec": 15, "rows": [
+      {"res": "480p", "audio": "yes", "usd": 0.04},
+      {"res": "720p", "audio": "yes", "usd": 0.08}]},
+
+    {"id": "gen45", "name": "Gen-4.5", "maker": "Runway", "seller": "runway", "maxSec": 10, "rows": [
+      {"res": "any", "audio": "no", "usd": 0.12}]},
+    {"id": "gen4turbo", "name": "Gen-4 Turbo", "maker": "Runway", "seller": "runway", "maxSec": 10, "rows": [
+      {"res": "any", "audio": "no", "usd": 0.05}]},
+    {"id": "aleph2", "name": "Aleph 2.0 (video edit)", "maker": "Runway", "seller": "runway", "minUsd": 0.56, "rows": [
+      {"res": "any", "audio": "no", "usd": 0.28}]},
+    {"id": "veo31rw", "name": "Veo 3.1", "maker": "Google", "seller": "runway", "maxSec": 8, "rows": [
+      {"res": "any", "audio": "no", "usd": 0.20},
+      {"res": "any", "audio": "yes", "usd": 0.40}]},
+    {"id": "veo31fastrw", "name": "Veo 3.1 Fast", "maker": "Google", "seller": "runway", "maxSec": 8, "rows": [
+      {"res": "any", "audio": "no", "usd": 0.10},
+      {"res": "any", "audio": "yes", "usd": 0.15}]}
+  ]
+}
