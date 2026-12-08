@@ -85,10 +85,13 @@
         "usd": {
           "480p": 0.2,
           "720p": 0.3,
-          "1080p": 0.68
+          "1080p": 0.68,
+          "4K": 1.1,
+          "draft": 0.2
         },
         "min": 0.8
-      }
+      },
+      "note": "Draft is billed at the 480p rate. The 1080p final from a draft is billed at the 1080p rate."
     },
     {
       "id": "dreamina",
@@ -102,7 +105,7 @@
           "720p": 0.352
         }
       },
-      "note": "In the US the first month of Basic can be $0.29. Dreamina lists an older yearly Advanced rate of $0.097 a second at 720p."
+      "note": "In the US the first month of Basic can be $0.29. Dreamina lists an older yearly Advanced rate of $0.097 a second at 720p. Draft (480p preview) is in the Dreamina app; its credit price is not listed."
     },
     {
       "id": "flova",
@@ -149,10 +152,12 @@
         "usd": {
           "480p": 0.2205,
           "720p": 0.473,
-          "1080p": 1.164
+          "1080p": 1.164,
+          "4K": 1.84,
+          "draft": 0.2205
         }
       },
-      "note": "Billed by tokens. Wider frames cost more."
+      "note": "Billed by tokens. Wider frames cost more. A draft is a 480p render; finish it at 1080p or 4K within 14 days."
     },
     {
       "id": "replicate",
@@ -180,9 +185,12 @@
         "usd": {
           "480p": 0.1082,
           "720p": 0.2433,
-          "1080p": 0.5985
+          "1080p": 0.5985,
+          "4K": 1.0234,
+          "draft": 0.1082
         }
-      }
+      },
+      "note": "4K is a separate model (seedance-2.5-4k). Draft renders at the 480p rate."
     },
     {
       "id": "kie",
@@ -195,9 +203,11 @@
         "usd": {
           "480p": 0.14,
           "720p": 0.315,
-          "1080p": 0.79
+          "1080p": 0.79,
+          "4K": 1.255
         }
-      }
+      },
+      "note": "Draft (480p preview) is offered, but no draft price is listed."
     },
     {
       "id": "atlas",
@@ -209,10 +219,47 @@
         "plan": "Pay as you go",
         "usd": {
           "480p": 0.117,
-          "720p": 0.117
+          "720p": 0.117,
+          "draft": 0.117
         }
       },
-      "note": "One rate for all sizes. Native 1080p costs more."
+      "note": "One rate for 480p and 720p. 1080p and 4K are offered, but their prices are not listed. A draft is billed as a normal 480p render."
+    },
+    {
+      "id": "byteplus",
+      "name": "BytePlus ModelArk",
+      "kind": "api",
+      "url": "https://docs.byteplus.com/en/docs/modelark/model-pricing",
+      "checked": "2026-12-08",
+      "payg": {
+        "plan": "Pay as you go ($10.70 a million tokens up to 720p, $11.70 at 1080p, $4.70 at 4K)",
+        "usd": {
+          "480p": 0.1028,
+          "720p": 0.2311,
+          "1080p": 0.5686,
+          "4K": 0.9137,
+          "draft": 0.1028
+        }
+      },
+      "note": "ByteDance's own API. Prices a second are for 16:9 at 24 fps, no video input. A draft costs the same as 480p."
+    },
+    {
+      "id": "picsart",
+      "name": "Picsart",
+      "kind": "api",
+      "url": "https://picsart.com/api-platform/models/seedance-2.5/pricing",
+      "checked": "2026-12-08",
+      "payg": {
+        "plan": "Pay as you go (image to video)",
+        "usd": {
+          "480p": 0.1234,
+          "720p": 0.2772,
+          "1080p": 0.6823,
+          "4K": 0.9312,
+          "draft": 0.1234
+        }
+      },
+      "note": "A draft is billed as a 480p render. Draft mode is also in the Picsart app."
     }
   ]
 }

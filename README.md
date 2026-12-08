@@ -20,11 +20,13 @@ Used by the "AI Video Cost" tool. Prices are USD per second of generated video, 
 Used by the "Seedance 2.5 Price Check" tool. One entry per site that sells Seedance 2.5.
 
 - `platforms[]`: `name`, `kind` (`app` or `api`), `url` (the site's own price page), `checked` (date this row was checked), optional `note`
-- Up to three prices, each with `plan` (short text) and `usd` (USD per second of video, keyed by `480p`, `720p`, `1080p`):
+- Up to three prices, each with `plan` (short text) and `usd` (USD per second of video, keyed by `480p`, `720p`, `1080p`, `4K`, `draft`):
   - `start`: the cheapest plan or pack that includes Seedance 2.5, billed monthly
   - `best`: the lowest price per second (usually the biggest plan, billed yearly)
   - `payg`: pay as you go / API, no plan
 - Optional `min` in a price: minimum charge in USD per generation.
+- `draft` is the price a second of a 480p Draft preview (Seedance 2.5 Draft mode). Add it only when the seller says what a draft costs (for example "billed at the 480p rate"). The final render from a draft is a second task at the 1080p or 4K price.
+- For token-billed sellers, convert to USD per second for a 16:9 frame at 24 fps (480p = 854 x 480, 720p = 1280 x 720, 1080p = 1920 x 1080, 4K = 3840 x 2160), without video input.
 - To get USD per second from credits: plan price / plan credits x credits per second.
 - For this file, the source can be any page on the seller's own website (price page, help page or blog), and API sellers that resell Seedance 2.5 count as sellers. Leave a price out when the site gives no USD price and no credit price.
 
