@@ -1,0 +1,218 @@
+{
+  "schema": 1,
+  "model": "Seedance 2.5",
+  "checked": "2026-12-08",
+  "currency": "USD",
+  "platforms": [
+    {
+      "id": "topview",
+      "name": "TopView",
+      "kind": "app",
+      "url": "https://www.topview.ai/pricing",
+      "checked": "2026-12-08",
+      "start": {
+        "plan": "Plus ($0.36 a credit)",
+        "usd": {
+          "480p": 0.252,
+          "720p": 0.54,
+          "1080p": 1.332
+        }
+      },
+      "best": {
+        "plan": "Ultra, yearly ($599.90 for 6,000 credits, 20% off Seedance 2.5)",
+        "usd": {
+          "480p": 0.056,
+          "720p": 0.12,
+          "1080p": 0.296
+        }
+      },
+      "note": "Business, Ultra and Team plans get 20% off Seedance 2.5 credits."
+    },
+    {
+      "id": "higgsfield",
+      "name": "Higgsfield",
+      "kind": "app",
+      "url": "https://higgsfield.ai/pricing",
+      "checked": "2026-12-08",
+      "start": {
+        "plan": "Plus, monthly ($59 for 1,200 credits)",
+        "usd": {
+          "720p": 0.344,
+          "1080p": 0.787
+        }
+      },
+      "best": {
+        "plan": "Ultra 9,000, yearly ($115 a month)",
+        "usd": {
+          "720p": 0.089,
+          "1080p": 0.204
+        }
+      },
+      "note": "Yearly prices were sale prices on the check date."
+    },
+    {
+      "id": "runway",
+      "name": "Runway",
+      "kind": "app",
+      "url": "https://runway.com/pricing",
+      "checked": "2026-12-08",
+      "start": {
+        "plan": "Pro, monthly ($35 for 2,250 credits)",
+        "usd": {
+          "480p": 0.311,
+          "720p": 0.467,
+          "1080p": 1.058
+        }
+      },
+      "best": {
+        "plan": "Max, yearly ($76 a month for 9,500 credits)",
+        "usd": {
+          "480p": 0.16,
+          "720p": 0.24,
+          "1080p": 0.544
+        }
+      },
+      "note": "Seedance 2.5 needs the Pro plan or higher."
+    },
+    {
+      "id": "runwayapi",
+      "name": "Runway API",
+      "kind": "api",
+      "url": "https://docs.dev.runwayml.com/guides/pricing/",
+      "checked": "2026-12-08",
+      "payg": {
+        "plan": "Pay as you go (1 credit = $0.01)",
+        "usd": {
+          "480p": 0.2,
+          "720p": 0.3,
+          "1080p": 0.68
+        },
+        "min": 0.8
+      }
+    },
+    {
+      "id": "dreamina",
+      "name": "Dreamina (CapCut)",
+      "kind": "app",
+      "url": "https://dreamina.capcut.com/seedance/seedance-2-5-pricing-2026",
+      "checked": "2026-12-08",
+      "start": {
+        "plan": "Basic, monthly ($15 for 1,575 credits)",
+        "usd": {
+          "720p": 0.352
+        }
+      },
+      "note": "In the US the first month of Basic can be $0.29. Dreamina lists an older yearly Advanced rate of $0.097 a second at 720p."
+    },
+    {
+      "id": "flova",
+      "name": "Flova",
+      "kind": "app",
+      "url": "https://www.flova.ai/en/pricing/",
+      "checked": "2026-12-08",
+      "note": "Seedance 2.5 rates are shown only inside the Flova app. Flova's own page lists 720p with a reference video from $0.045 a second on the Pro yearly offer."
+    },
+    {
+      "id": "creaa",
+      "name": "Creaa",
+      "kind": "app",
+      "url": "https://creaa.ai/blog/seedance-2-5-pricing",
+      "checked": "2026-12-08",
+      "best": {
+        "plan": "MAX (about $0.18 a second, as listed by Creaa)",
+        "usd": {
+          "720p": 0.184
+        }
+      }
+    },
+    {
+      "id": "endless",
+      "name": "Endless",
+      "kind": "app",
+      "url": "https://endless.app/blog/seedance-pricing",
+      "checked": "2026-12-08",
+      "start": {
+        "plan": "Hobby ($23 for 1,600 credits, about $2.07 for 5 s, as listed by Endless)",
+        "usd": {
+          "720p": 0.414
+        }
+      }
+    },
+    {
+      "id": "fal",
+      "name": "fal",
+      "kind": "api",
+      "url": "https://fal.ai/models/bytedance/seedance-2.5/text-to-video",
+      "checked": "2026-12-08",
+      "payg": {
+        "plan": "Pay as you go",
+        "usd": {
+          "480p": 0.2205,
+          "720p": 0.473,
+          "1080p": 1.164
+        }
+      },
+      "note": "Billed by tokens. Wider frames cost more."
+    },
+    {
+      "id": "replicate",
+      "name": "Replicate",
+      "kind": "api",
+      "url": "https://replicate.com/bytedance/seedance-2.5",
+      "checked": "2026-12-08",
+      "payg": {
+        "plan": "Pay as you go",
+        "usd": {
+          "480p": 0.1028,
+          "720p": 0.2312
+        }
+      },
+      "note": "With a reference video: $0.4304 (480p) and $0.9676 (720p) a second."
+    },
+    {
+      "id": "segmind",
+      "name": "Segmind",
+      "kind": "api",
+      "url": "https://www.segmind.com/models/seedance-2.5/pricing",
+      "checked": "2026-12-08",
+      "payg": {
+        "plan": "Pay as you go",
+        "usd": {
+          "480p": 0.1082,
+          "720p": 0.2433,
+          "1080p": 0.5985
+        }
+      }
+    },
+    {
+      "id": "kie",
+      "name": "Kie.ai",
+      "kind": "api",
+      "url": "https://kie.ai/seedance-2-5",
+      "checked": "2026-12-08",
+      "payg": {
+        "plan": "Pay as you go (1 credit = $0.005)",
+        "usd": {
+          "480p": 0.14,
+          "720p": 0.315,
+          "1080p": 0.79
+        }
+      }
+    },
+    {
+      "id": "atlas",
+      "name": "Atlas Cloud",
+      "kind": "api",
+      "url": "https://www.atlascloud.ai/models/bytedance/seedance-2.5/text-to-video",
+      "checked": "2026-12-08",
+      "payg": {
+        "plan": "Pay as you go",
+        "usd": {
+          "480p": 0.117,
+          "720p": 0.117
+        }
+      },
+      "note": "One rate for all sizes. Native 1080p costs more."
+    }
+  ]
+}
